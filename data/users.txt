@@ -1,0 +1,3 @@
+ADMIN|A1|admin|admin123|System Administrator|admin@cinema.local
+CUSTOMER|C2|maro|maro|Marwan Hatem|maro@gmail.com
+CUSTOMER|C3|abdulrahman|a1234|Abdulrahman Gamal|abdulrahmangamal151@gmail.com
